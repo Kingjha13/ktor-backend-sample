@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.ktor.samples.kodein.KodeinAdvancedApplicationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-26T10:52:01.981Z" hostname="CVRC107LABPC11" time="0.544">
+  <properties/>
+  <testcase name="get default users" classname="io.ktor.samples.kodein.KodeinAdvancedApplicationTest" time="0.526"/>
+  <testcase name="get user" classname="io.ktor.samples.kodein.KodeinAdvancedApplicationTest" time="0.009"/>
+  <testcase name="testGetFakeUsers" classname="io.ktor.samples.kodein.KodeinAdvancedApplicationTest" time="0.008"/>
+  <system-out><![CDATA[16:22:02.355 [DefaultDispatcher-worker-1 @call-context#3] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+16:22:02.418 [DefaultDispatcher-worker-1 @call-context#3] INFO io.ktor.test -- Application started in 0.072 seconds.
+16:22:02.420 [DefaultDispatcher-worker-2 @coroutine#5] INFO io.ktor.test -- Responding at http://localhost:80
+16:22:02.420 [DefaultDispatcher-worker-2 @coroutine#5] INFO io.ktor.test -- Responding at https://localhost:443
+16:22:02.511 [DefaultDispatcher-worker-5 @call-context#15] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+16:22:02.512 [DefaultDispatcher-worker-5 @call-context#15] INFO io.ktor.test -- Application started in 0.002 seconds.
+16:22:02.512 [DefaultDispatcher-worker-6 @coroutine#17] INFO io.ktor.test -- Responding at http://localhost:80
+16:22:02.512 [DefaultDispatcher-worker-6 @coroutine#17] INFO io.ktor.test -- Responding at https://localhost:443
+16:22:02.520 [DefaultDispatcher-worker-5 @call-context#27] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+16:22:02.522 [DefaultDispatcher-worker-5 @call-context#27] INFO io.ktor.test -- Application started in 0.002 seconds.
+16:22:02.522 [DefaultDispatcher-worker-9 @coroutine#29] INFO io.ktor.test -- Responding at http://localhost:80
+16:22:02.522 [DefaultDispatcher-worker-9 @coroutine#29] INFO io.ktor.test -- Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

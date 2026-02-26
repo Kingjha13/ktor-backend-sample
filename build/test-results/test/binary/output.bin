@@ -1,0 +1,12 @@
+ù16:22:02.355 [DefaultDispatcher-worker-1 @call-context#3] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+v16:22:02.418 [DefaultDispatcher-worker-1 @call-context#3] INFO io.ktor.test -- Application started in 0.072 seconds.
+o16:22:02.420 [DefaultDispatcher-worker-2 @coroutine#5] INFO io.ktor.test -- Responding at http://localhost:80
+q16:22:02.420 [DefaultDispatcher-worker-2 @coroutine#5] INFO io.ktor.test -- Responding at https://localhost:443
+û16:22:02.511 [DefaultDispatcher-worker-5 @call-context#15] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+w16:22:02.512 [DefaultDispatcher-worker-5 @call-context#15] INFO io.ktor.test -- Application started in 0.002 seconds.
+p16:22:02.512 [DefaultDispatcher-worker-6 @coroutine#17] INFO io.ktor.test -- Responding at http://localhost:80
+r16:22:02.512 [DefaultDispatcher-worker-6 @coroutine#17] INFO io.ktor.test -- Responding at https://localhost:443
+û16:22:02.520 [DefaultDispatcher-worker-5 @call-context#27] INFO io.ktor.test -- No ktor.deployment.watch patterns specified, automatic reload is not active.
+w16:22:02.522 [DefaultDispatcher-worker-5 @call-context#27] INFO io.ktor.test -- Application started in 0.002 seconds.
+p16:22:02.522 [DefaultDispatcher-worker-9 @coroutine#29] INFO io.ktor.test -- Responding at http://localhost:80
+r16:22:02.522 [DefaultDispatcher-worker-9 @coroutine#29] INFO io.ktor.test -- Responding at https://localhost:443

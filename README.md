@@ -1,13 +1,17 @@
 # Kodein-DI
 
-A sample project for [Ktor](https://ktor.io) showing how to use [Kodein DI](https://kodein.org/Kodein-DI/) with Ktor.
+A sample project for [Ktor](https://ktor.io) demonstrating how to integrate
+[Kodein DI](https://kodein.org/Kodein-DI/) for dependency injection.
 
-## Running
+This example shows how controllers can be discovered automatically
+from DI bindings and how routes can be registered dynamically using
+type-safe routing with `@Resource`.
 
-Execute this command to run the sample:
+---
+
+## Running the Sample
+
+To run the application locally:
 
 ```bash
 ./gradlew run
-```
-
-Then, navigate to [http://localhost:8080/users](http://localhost:8080/users) to see the sample home page.
