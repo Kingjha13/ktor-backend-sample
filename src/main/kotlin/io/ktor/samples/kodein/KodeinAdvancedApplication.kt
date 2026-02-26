@@ -8,6 +8,7 @@ import io.ktor.server.netty.*
 import io.ktor.server.plugins.defaultheaders.*
 import io.ktor.server.resources.*
 import io.ktor.server.resources.Resources
+import io.ktor.server.response.respondText
 import io.ktor.server.routing.*
 import kotlinx.html.*
 import org.kodein.di.*
@@ -89,6 +90,9 @@ object Users {
                 }
             }
 
+            get("/") {
+                call.respondText("Ktor Backend Running 🚀")
+            }
             /**
              * GET route for [Routes.User] /users/{name}, it responds
              * with an HTML showing the provided user by [Routes.User.name].
