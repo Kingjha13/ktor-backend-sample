@@ -25,14 +25,22 @@ import org.kodein.type.jvmType
  * automatically detect mapped [KodeinController] subtypes
  * and will register the declared routes.
  */
+//fun main() {
+//    embeddedServer(Netty, port = 8080) {
+//        kodeinApplication { application ->
+//            advancedApplication(application)
+//        }
+//    }.start(wait = true)
+//}
 fun main() {
-    embeddedServer(Netty, port = 8080) {
+    val port = System.getenv("PORT")?.toInt() ?: 8080
+
+    embeddedServer(Netty, port = port) {
         kodeinApplication { application ->
             advancedApplication(application)
         }
     }.start(wait = true)
 }
-
 internal fun DI.MainBuilder.advancedApplication(application: Application) {
     // This adds Date and Server headers to each response and would allow you to configure
     // additional headers served to each response.
