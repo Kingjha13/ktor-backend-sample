@@ -35,7 +35,11 @@ import org.kodein.type.jvmType
 fun main() {
     val port = System.getenv("PORT")?.toInt() ?: 8080
 
-    embeddedServer(Netty, port = port) {
+    embeddedServer(
+        Netty,
+        port = port,
+        host = "0.0.0.0"
+    ) {
         kodeinApplication { application ->
             advancedApplication(application)
         }
