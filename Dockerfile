@@ -1,17 +1,10 @@
-# -------- Stage 1: Build --------
-FROM eclipse-temurin:17-jdk AS build
+FROM eclipse-temurin:17-jdk
 
 WORKDIR /app
 COPY . .
 RUN chmod +x gradlew
-RUN ./gradlew shadowJar --no-daemon
-
-# -------- Stage 2: Run --------
-FROM eclipse-temurin:17-jdk
-
-WORKDIR /app
-COPY --from=build /app/build/libs/*-all.jar app.jar
+RUN ./gradlew build --no-daemon
 
 EXPOSE 8080
 
-CMD ["java", "-jar", "app.jar"]
+CMD ["sh", "-c", "java -jar build/libs/*-all.jar"]
