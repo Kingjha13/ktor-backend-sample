@@ -10,9 +10,8 @@ RUN ./gradlew shadowJar --no-daemon
 FROM eclipse-temurin:17-jdk
 
 WORKDIR /app
-
 COPY --from=build /app/build/libs/*-all.jar app.jar
 
 EXPOSE 8080
 
-CMD ["sh", "-c", "java -DPORT=$PORT -jar app.jar"]
+CMD ["java", "-jar", "app.jar"]
