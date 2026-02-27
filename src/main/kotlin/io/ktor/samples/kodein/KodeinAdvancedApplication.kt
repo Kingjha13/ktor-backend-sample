@@ -13,10 +13,10 @@ import org.kodein.di.*
 import org.kodein.type.jvmType
 
 /**
- * Application entry point.
+ * An entry point of the embedded-server sample program.
  *
- * Starts an embedded Netty server on port 8080
- * and bootstraps the application using DI.
+ * Starts a Netty server on port 8080 and registers routes
+ * using the kodeinApplication bootstrap function.
  */
 fun main() {
     embeddedServer(Netty, port = 8080) {
@@ -41,7 +41,7 @@ object Users {
 
         override fun Routing.registerRoutes() {
 
-            // Root route using typed resources
+            // Root route (minimal addition)
             get<Routes.Root> {
                 call.respondHtml {
                     body {
@@ -71,10 +71,10 @@ object Users {
                 }
             }
 
-            get<Routes.User> { resource ->
+            get<Routes.User> { user ->
                 call.respondHtml {
                     body {
-                        h1 { +resource.name }
+                        h1 { +user.name }
                     }
                 }
             }
@@ -107,9 +107,6 @@ object Users {
     }
 }
 
-/**
- * Bootstraps DI and automatically registers all KodeinController subclasses.
- */
 fun Application.kodeinApplication(
     kodeinMapper: DI.MainBuilder.(Application) -> Unit = {}
 ) {
@@ -123,7 +120,6 @@ fun Application.kodeinApplication(
     }
 
     routing {
-
         fun findControllers(kodein: DI): List<KodeinController> =
             kodein.container.tree.bindings.keys
                 .filter { bind ->
